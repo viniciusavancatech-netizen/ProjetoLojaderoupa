@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanStyle | Moda Urbana & Estilo</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Urban<span>Style</span></h1>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="active" data-pt="Home" data-en="Home">Home</a>
+            <a href="social.html" data-pt="Social" data-en="Formal">Social</a>
+            <a href="esportiva.html" data-pt="Esportiva" data-en="Sportswear">Esportiva</a>
+            <a href="calcados.html" data-pt="Calçados" data-en="Footwear">Calçados</a>
+        </nav>
+
+        <div class="header-controls">
+            <select id="lang-toggle" title="Selecione o Idioma">
+                <option value="pt">PT 🇧🇷</option>
+                <option value="en">EN 🇺🇸</option>
+            </select>
+
+            <button id="theme-toggle" title="Alternar Tema"><i class="fa-solid fa-moon"></i></button>
+
+            <div class="tts-controls">
+                <button id="tts-toggle" title="Ativar Voz"><i class="fa-solid fa-volume-high"></i></button>
+                <select id="tts-voice">
+                    <option value="female" data-pt="Voz Feminina" data-en="Female Voice">Voz Feminina</option>
+                    <option value="male" data-pt="Voz Masculina" data-en="Male Voice">Voz Masculina</option>
+                </select>
+            </div>
+
+            <button id="cart-btn" class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero-slider">
+        <div class="slides">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200');">
+                <div class="slide-content">
+                    <h2 data-pt="Nova Coleção Urbana 2026" data-en="New Urban Collection 2026">Nova Coleção Urbana 2026</h2>
+                    <p data-pt="Encontre as melhores tendências." data-en="Find the best trends.">Encontre as melhores tendências.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200');">
+                <div class="slide-content">
+                    <h2 data-pt="Estilo & Conforto" data-en="Style & Comfort">Estilo & Conforto</h2>
+                    <p data-pt="Peças exclusivas com preços convertidos em tempo real." data-en="Exclusive items with real-time currency conversion.">Peças exclusivas com preços convertidos em tempo real.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title" data-pt="Produtos em Destaque" data-en="Featured Products">Produtos em Destaque</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="img/camisa.jpg" alt="Camisa Social Slim" onerror="this.src='https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400'">
+                <h3 data-pt="Camisa Social Slim Fit" data-en="Slim Fit Dress Shirt">Camisa Social Slim Fit</h3>
+                <p class="price">$45.00</p>
+                <button class="btn-primary add-to-cart-btn" 
+                        data-id="1" 
+                        data-name-pt="Camisa Social Slim Fit" 
+                        data-name-en="Slim Fit Dress Shirt"
+                        data-price="45.00" 
+                        data-img="img/camisa.jpg"
+                        data-pt="Comprar"
+                        data-en="Buy Now">
+                    Comprar
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="img/tenis.jpg" alt="Tênis Running Pro" onerror="this.src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400'">
+                <h3 data-pt="Tênis Running Pro" data-en="Pro Running Shoes">Tênis Running Pro</h3>
+                <p class="price">$89.90</p>
+                <button class="btn-primary add-to-cart-btn" 
+                        data-id="2" 
+                        data-name-pt="Tênis Running Pro" 
+                        data-name-en="Pro Running Shoes"
+                        data-price="89.90" 
+                        data-img="img/tenis.jpg"
+                        data-pt="Comprar"
+                        data-en="Buy Now">
+                    Comprar
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="img/jaqueta.jpg" alt="Jaqueta Esportiva" onerror="this.src='https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400'">
+                <h3 data-pt="Jaqueta Esportiva Dry" data-en="Dry Sport Jacket">Jaqueta Esportiva Dry</h3>
+                <p class="price">$60.00</p>
+                <button class="btn-primary add-to-cart-btn" 
+                        data-id="3" 
+                        data-name-pt="Jaqueta Esportiva Dry" 
+                        data-name-en="Dry Sport Jacket"
+                        data-price="60.00" 
+                        data-img="img/jaqueta.jpg"
+                        data-pt="Comprar"
+                        data-en="Buy Now">
+                    Comprar
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="img/calca.jpg" alt="Calça Alfaiataria" onerror="this.src='https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400'">
+                <h3 data-pt="Calça Alfaiataria Premium" data-en="Premium Tailored Pants">Calça Alfaiataria Premium</h3>
+                <p class="price">$75.00</p>
+                <button class="btn-primary add-to-cart-btn" 
+                        data-id="4" 
+                        data-name-pt="Calça Alfaiataria Premium" 
+                        data-name-en="Premium Tailored Pants"
+                        data-price="75.00" 
+                        data-img="img/calca.jpg"
+                        data-pt="Comprar"
+                        data-en="Buy Now">
+                    Comprar
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-cart">&times;</span>
+            <h2 data-pt="Seu Carrinho" data-en="Your Cart">Seu Carrinho</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <p><span data-pt="Cotação Atual" data-en="Current Rate">Cotação Atual</span>: <strong>1 USD = <span id="exchange-rate">--</span> BRL</strong></p>
+                <p><span data-pt="Total (USD)" data-en="Total (USD)">Total (USD)</span>: <strong id="total-usd">$0.00</strong></p>
+                <p><span data-pt="Total Estimado (BRL)" data-en="Estimated Total (BRL)">Total Estimado (BRL)</span>: <strong id="total-brl">R$ 0,00</strong></p>
+            </div>
+            <button id="checkout-btn" class="btn-primary" data-pt="Finalizar Compra" data-en="Checkout">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-checkout">&times;</span>
+            <h2 data-pt="Finalizar Pedido" data-en="Complete Order">Finalizar Pedido</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label for="client-name" data-pt="Nome Completo:" data-en="Full Name:">Nome Completo:</label>
+                    <input type="text" id="client-name" required placeholder="Digite seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="client-email" data-pt="E-mail para confirmação:" data-en="Confirmation Email:">E-mail para confirmação:</label>
+                    <input type="email" id="client-email" required placeholder="seuemail@exemplo.com">
+                </div>
+                <button type="submit" class="btn-primary" data-pt="Confirmar e Enviar Comprovante" data-en="Confirm & Send Receipt">Confirmar e Enviar Comprovante</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="exit-modal" class="modal">
+        <div class="modal-content exit-content">
+            <span class="close-btn" id="close-exit">&times;</span>
+            <i class="fa-solid fa-gift exit-icon"></i>
+            <h2 data-pt="Não vá embora ainda!" data-en="Don't leave yet!">Não vá embora ainda!</h2>
+            <p><span data-pt="Ganhe" data-en="Get">Ganhe</span> <strong>15% OFF</strong> <span data-pt="na sua primeira compra com o cupom:" data-en="on your first order with coupon:">na sua primeira compra com o cupom:</span></p>
+            <div class="coupon-code">URBAN15</div>
+        </div>
+    </div>
+
+    <div class="chatbot-widget">
+        <button id="chatbot-toggle"><i class="fa-solid fa-comments"></i></button>
+        <div id="chatbot-box" class="chatbot-box hidden">
+            <div class="chatbot-header">
+                <h3 data-pt="Atendimento UrbanStyle" data-en="UrbanStyle Support">Atendimento UrbanStyle</h3>
+                <span id="close-chat">&times;</span>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <p class="bot-msg" data-pt="Olá! Como posso ajudar você hoje?" data-en="Hello! How can I help you today?">Olá! Como posso ajudar você hoje?</p>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Digite sua mensagem...">
+                <button id="send-chat"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p><span data-pt="Desenvolvido por" data-en="Developed by">Desenvolvido por</span> <strong>Vinicius</strong> - <span data-pt="Todos os direitos reservados." data-en="All rights reserved.">Todos os direitos reservados.</span> © 2026.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>(function(){ emailjs.init("SUA_PUBLIC_KEY_EMAILJS"); })();</script>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
